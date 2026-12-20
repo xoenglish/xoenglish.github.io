@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register Stratification of Exam Lexicons &amp; Pronoun-Slot Retrieval (4.84M-Sentence Corpus) — XO English Corpus Notes</title>
+<meta name="description" content="Empirical study and open dataset examining IELTS, TOEFL, GRE, and BEC vocabulary stratification and pronoun-slot idiom recall across 4,842,274 sentences.">
+<link rel="canonical" href="https://xoenglish.github.io/exam-vocab-register-study/">
+<style>
+  body{font-family:Georgia,"Times New Roman",serif;max-width:860px;margin:36px auto;padding:0 20px;line-height:1.65;color:#111827;background:#fff}
+  h1,h2,h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#0f172a}
+  h1{font-size:1.75rem;line-height:1.25}
+  h2{font-size:1.25rem;margin-top:2rem;border-bottom:1px solid #e2e8f0;padding-bottom:6px}
+  a{color:#0369a1}
+  table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.92rem}
+  th,td{border:1px solid #cbd5e1;padding:7px 9px;text-align:left}
+  th{background:#f8fafc}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .box{background:#f8fafc;border-left:4px solid #0369a1;padding:12px 16px;margin:16px 0}
+  nav{font-size:.9rem;margin-bottom:20px;color:#475569}
+</style>
+</head>
+<body>
+<nav><a href="/">XO English Corpus Notes</a> &rsaquo; Exam Vocabulary &amp; Slot Retrieval Study (Dec 2026)</nav>
+<main>
+<h1>Register Stratification of Standardized English Exam Lexicons and Pronoun-Slot Recall Failure in Subtitle Concordancing</h1>
+<p><strong>Author:</strong> Owen Lee (XO English Corpus Research Group) · <strong>Date:</strong> December 20, 2026 · <strong>Extends:</strong> <a href="https://doi.org/10.5281/zenodo.25446315">doi:10.5281/zenodo.25446315</a></p>
+
+<div class="box">
+  <strong>Open Preprint &amp; Replication Dataset:</strong>
+  <a href="./data/XO_English_Register_Stratification_And_Slot_Retrieval_2026.pdf">Download Full 7-Page PDF Preprint</a> ·
+  <a href="./data/xoenglish_exam_strata_100.csv">Exam Strata CSV (n=100)</a> ·
+  <a href="./data/xoenglish_slot_idioms_30.csv">Slot Idioms CSV (n=30)</a> ·
+  <a href="./data/paper2_corpus_dataset.json">Full JSON Snapshot</a>
+</div>
+
+<h2>1. Overview and Corpus Scope</h2>
+<p>Using the live multimodal concordance at <a href="https://www.xoenglish.com/">XO English</a> (<a href="https://www.xoenglish.com/corpus/">corpus sources</a>), which indexes <strong>4,842,274</strong> attested English sentences across <strong>8,241</strong> works — TV series (1,416,284 lines), feature films (678,035 lines), public talks and TED speeches (1,539,514 lines), and classic literature (1,116,203 sentences) — this study quantifies two structural problems in computer-assisted language learning (CALL): (1) register stratification across standardized examination lexicons, and (2) spoken-dialogue recall collapse when literal substring search engines ignore open pronoun slots.</p>
+
+<h2>2. Study 1: Exam Vocabulary Register Divergence (N = 100)</h2>
+<p>Examining all <strong>11,957</strong> unique lemmas across IELTS (5,255), TOEFL (5,621), GRE (7,183), and BEC (2,364) word lists published on <a href="https://www.xoenglish.com/browse/exam-vocab/">XO English Exam Vocabulary</a> (14,458 unique lemmas across all seven syllabi), only 583 lemmas (4.9%) appear in all four international tests, whereas 3,356 GRE lemmas (46.7%) are exclusive to GRE. Drawing a stratified random sample of <em>N</em> = 100 alphabetic lemmas (&ge;4 characters; <em>n</em> = 25 each across <em>Core-4</em>, <em>IELTS-Only</em>, <em>BEC-Only</em>, and <em>GRE-Only</em>) reveals significant register stratification (Kruskal–Wallis: screen share <em>H</em> = 8.261, <em>p</em> = 0.0409; public-talk share <em>H</em> = 11.149, <em>p</em> = 0.0109; classic-book share <em>H</em> = 8.185, <em>p</em> = 0.0423):</p>
+
+<table>
+  <thead>
+    <tr><th>Stratum (Pool &ge;4 chars)</th><th class="num">Median Hits (IQR)</th><th class="num">Med. Screen %</th><th class="num">Med. Talks %</th><th class="num">Med. Book %</th><th class="num">&ge;80% Literary</th><th class="num">Entropy</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Core-4 (n=25 / 578)</td><td class="num">2,360 (1,045–4,397)</td><td class="num">13.1%</td><td class="num">11.0%</td><td class="num">73.5%</td><td class="num">36%</td><td class="num">0.629</td></tr>
+    <tr><td>IELTS-Only (n=25 / 1,342)</td><td class="num">1,526 (633–7,326)</td><td class="num">11.3%</td><td class="num">16.7%</td><td class="num">69.5%</td><td class="num">16%</td><td class="num">0.679</td></tr>
+    <tr><td>BEC-Only (n=25 / 536)</td><td class="num">259 (76–1,694)</td><td class="num">11.3%</td><td class="num">11.4%</td><td class="num">76.4%</td><td class="num">44%</td><td class="num">0.600</td></tr>
+    <tr><td>GRE-Only (n=25 / 3,295)</td><td class="num">230 (81–1,322)</td><td class="num">4.3%</td><td class="num">5.3%</td><td class="num">84.1%</td><td class="num">56%</td><td class="num">0.420</td></tr>
+  </tbody>
+</table>
+
+<p><em>IELTS-Only</em> vocabulary peaks in public talks (median 16.7%, over triple <em>GRE-Only</em> at 5.3%), confirming TED-style speeches as a natural lexical bridge (e.g., <a href="https://www.xoenglish.com/word/asymmetry/">asymmetry</a>: 53.3% public talks). By contrast, 56.0% of sampled <em>GRE-Only</em> items appear &ge;80% in classic books versus 16.0% for <em>IELTS-Only</em> (Mann–Whitney <em>p</em> = 0.0062).</p>
+
+<h2>3. Study 2: Open-Slot Idioms &amp; Literal Search Blindness (N = 30)</h2>
+<p>A census of all <strong>2,399</strong> entries in the <a href="https://www.xoenglish.com/phrasebook/">XO English Phrasebook</a> finds that <strong>586 entries (24.4%)</strong> use open argument placeholders (<code>one's</code> 327, <code>someone</code> 109, <code>something</code> 101, <code>somebody</code> 66, <code>oneself</code> 20). Across 30 sampled slot idioms, literal substring search recovers just <strong>8 of 5,412</strong> attested lines (<strong>0.15%</strong> recall; <strong>90.0%</strong> complete zero-hit failure) and erases <strong>100.0%</strong> of spoken screen and public-talk lines (0/592 TV, 0/209 film, 0/163 talks), whereas clause-bounded slot expansion via <code>xo-search-v3</code> runs at a median server latency of <strong>12.05 ms</strong> (examples: <a href="https://www.xoenglish.com/phrase/worth-one-s-while/">worth one's while</a>: 240 vs. 6; <a href="https://www.xoenglish.com/phrase/steal-one-s-thunder/">steal one's thunder</a>: 32 vs. 0; <a href="https://www.xoenglish.com/phrase/cut-somebody-some-slack/">cut somebody some slack</a>: 25 vs. 0).</p>
+
+<h2>4. Classroom Worksheets, API &amp; Earlier Study</h2>
+<ul>
+  <li><a href="https://www.xoenglish.com/research/english-registers-corpus-study/">Four-Register Baseline Study</a> (companion paper on xoenglish.com)</li>
+  <li><a href="https://www.xoenglish.com/teachers/">Free Printable 45-Minute ESL/EAP Register Worksheets</a></li>
+  <li><a href="https://www.xoenglish.com/docs/api/">Read-Only Partner API Documentation</a> &amp; <a href="https://github.com/xoenglish/xoenglish-mcp">MIT-Licensed MCP Server</a></li>
+</ul>
+
+<p><em>Disclosure: Owen Lee is a builder and maintainer of XO English. All counts were queried from public read-only endpoints and checked for stability before analysis; core search and datasets require no login.</em></p>
+</main>
+</body>
+</html>

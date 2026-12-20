@@ -1,0 +1,2521 @@
+{
+  "collected_at": "2026-12-20T22:55:39+08:00",
+  "seed": 20261220,
+  "corpus_stats_hero": {
+    "sentences": 4842274,
+    "tv_series": 25,
+    "films": 518,
+    "books": 1178,
+    "talks": 6520,
+    "works": 8241,
+    "vocab_words": 14458,
+    "phrases": 3669,
+    "phrases_idiom": 2655,
+    "phrases_cool": 1100,
+    "phrases_overlap": 80
+  },
+  "corpus_stats_subcorpora": {
+    "tv": {
+      "episodes": 2552,
+      "min_clips": 89635,
+      "lines": 1416284
+    },
+    "movie": {
+      "films": 520,
+      "min_clips": 57549,
+      "lines": 678035
+    },
+    "speech": {
+      "lines": 1539514,
+      "talks": 6520,
+      "min_talks": 76070,
+      "voices": 66,
+      "min_top100": 1609,
+      "n_top100": 100
+    },
+    "book": {
+      "lines": 1116203,
+      "unique_words": 533064,
+      "min_voices": 27628,
+      "audio_files": 4106
+    }
+  },
+  "strata_pool_sizes": {
+    "Core-4": 583,
+    "IELTS-Only": 1394,
+    "BEC-Only": 542,
+    "GRE-Only": 3332
+  },
+  "vocab_records": [
+    {
+      "stratum": "Core-4",
+      "word": "bubble",
+      "total": 2719,
+      "counts": {
+        "tv": 232,
+        "movie": 203,
+        "speech": 711,
+        "book": 1573,
+        "all": 2719
+      },
+      "server_ms": 10.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "terminate",
+      "total": 2310,
+      "counts": {
+        "tv": 254,
+        "movie": 105,
+        "speech": 229,
+        "book": 1722,
+        "all": 2310
+      },
+      "server_ms": 10.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "casual",
+      "total": 2069,
+      "counts": {
+        "tv": 293,
+        "movie": 72,
+        "speech": 254,
+        "book": 1450,
+        "all": 2069
+      },
+      "server_ms": 12.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "fraud",
+      "total": 2954,
+      "counts": {
+        "tv": 505,
+        "movie": 135,
+        "speech": 290,
+        "book": 2024,
+        "all": 2954
+      },
+      "server_ms": 6.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "occupation",
+      "total": 2360,
+      "counts": {
+        "tv": 48,
+        "movie": 31,
+        "speech": 118,
+        "book": 2163,
+        "all": 2360
+      },
+      "server_ms": 10.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "vigorous",
+      "total": 2239,
+      "counts": {
+        "tv": 20,
+        "movie": 9,
+        "speech": 39,
+        "book": 2171,
+        "all": 2239
+      },
+      "server_ms": 15.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "fundamental",
+      "total": 2864,
+      "counts": {
+        "tv": 64,
+        "movie": 14,
+        "speech": 1513,
+        "book": 1273,
+        "all": 2864
+      },
+      "server_ms": 12.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "elite",
+      "total": 1569,
+      "counts": {
+        "tv": 158,
+        "movie": 48,
+        "speech": 417,
+        "book": 946,
+        "all": 1569
+      },
+      "server_ms": 14.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "warehouse",
+      "total": 1002,
+      "counts": {
+        "tv": 152,
+        "movie": 42,
+        "speech": 154,
+        "book": 654,
+        "all": 1002
+      },
+      "server_ms": 11.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "magnificent",
+      "total": 4397,
+      "counts": {
+        "tv": 68,
+        "movie": 60,
+        "speech": 190,
+        "book": 4079,
+        "all": 4397
+      },
+      "server_ms": 12.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "adequate",
+      "total": 1045,
+      "counts": {
+        "tv": 37,
+        "movie": 14,
+        "speech": 113,
+        "book": 881,
+        "all": 1045
+      },
+      "server_ms": 11.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "convert",
+      "total": 26296,
+      "counts": {
+        "tv": 1961,
+        "movie": 511,
+        "speech": 3720,
+        "book": 20104,
+        "all": 26296
+      },
+      "server_ms": 11.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "trait",
+      "total": 28726,
+      "counts": {
+        "tv": 2276,
+        "movie": 1400,
+        "speech": 5481,
+        "book": 19569,
+        "all": 28726
+      },
+      "server_ms": 11.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "agenda",
+      "total": 510,
+      "counts": {
+        "tv": 180,
+        "movie": 20,
+        "speech": 239,
+        "book": 71,
+        "all": 510
+      },
+      "server_ms": 11.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "hike",
+      "total": 306,
+      "counts": {
+        "tv": 115,
+        "movie": 34,
+        "speech": 105,
+        "book": 52,
+        "all": 306
+      },
+      "server_ms": 12.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "endow",
+      "total": 2636,
+      "counts": {
+        "tv": 283,
+        "movie": 79,
+        "speech": 231,
+        "book": 2043,
+        "all": 2636
+      },
+      "server_ms": 11.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "crumble",
+      "total": 1234,
+      "counts": {
+        "tv": 60,
+        "movie": 31,
+        "speech": 91,
+        "book": 1052,
+        "all": 1234
+      },
+      "server_ms": 11.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "sacred",
+      "total": 8336,
+      "counts": {
+        "tv": 1184,
+        "movie": 699,
+        "speech": 695,
+        "book": 5758,
+        "all": 8336
+      },
+      "server_ms": 15.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "unanimous",
+      "total": 705,
+      "counts": {
+        "tv": 23,
+        "movie": 15,
+        "speech": 33,
+        "book": 634,
+        "all": 705
+      },
+      "server_ms": 12.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "exclusive",
+      "total": 4881,
+      "counts": {
+        "tv": 290,
+        "movie": 113,
+        "speech": 535,
+        "book": 3943,
+        "all": 4881
+      },
+      "server_ms": 11.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "embrace",
+      "total": 4681,
+      "counts": {
+        "tv": 137,
+        "movie": 55,
+        "speech": 662,
+        "book": 3827,
+        "all": 4681
+      },
+      "server_ms": 14.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "cosmopolitan",
+      "total": 193,
+      "counts": {
+        "tv": 30,
+        "movie": 1,
+        "speech": 25,
+        "book": 137,
+        "all": 193
+      },
+      "server_ms": 18.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "shrink",
+      "total": 7376,
+      "counts": {
+        "tv": 269,
+        "movie": 157,
+        "speech": 407,
+        "book": 6543,
+        "all": 7376
+      },
+      "server_ms": 15.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "awkward",
+      "total": 2730,
+      "counts": {
+        "tv": 414,
+        "movie": 89,
+        "speech": 221,
+        "book": 2006,
+        "all": 2730
+      },
+      "server_ms": 14.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "Core-4",
+      "word": "escalate",
+      "total": 250,
+      "counts": {
+        "tv": 59,
+        "movie": 9,
+        "speech": 157,
+        "book": 25,
+        "all": 250
+      },
+      "server_ms": 11.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "countryside",
+      "total": 498,
+      "counts": {
+        "tv": 8,
+        "movie": 19,
+        "speech": 112,
+        "book": 359,
+        "all": 498
+      },
+      "server_ms": 10.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "similar",
+      "total": 8642,
+      "counts": {
+        "tv": 190,
+        "movie": 66,
+        "speech": 1888,
+        "book": 6498,
+        "all": 8642
+      },
+      "server_ms": 10.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "feast",
+      "total": 35896,
+      "counts": {
+        "tv": 2301,
+        "movie": 1398,
+        "speech": 4443,
+        "book": 27754,
+        "all": 35896
+      },
+      "server_ms": 28.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "facial",
+      "total": 2721,
+      "counts": {
+        "tv": 273,
+        "movie": 121,
+        "speech": 878,
+        "book": 1449,
+        "all": 2721
+      },
+      "server_ms": 82.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "crime",
+      "total": 42980,
+      "counts": {
+        "tv": 1993,
+        "movie": 587,
+        "speech": 2053,
+        "book": 38347,
+        "all": 42980
+      },
+      "server_ms": 8.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "aridity",
+      "total": 233,
+      "counts": {
+        "tv": 2,
+        "movie": 1,
+        "speech": 16,
+        "book": 214,
+        "all": 233
+      },
+      "server_ms": 88.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "bamboo",
+      "total": 744,
+      "counts": {
+        "tv": 32,
+        "movie": 36,
+        "speech": 113,
+        "book": 563,
+        "all": 744
+      },
+      "server_ms": 10.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "fridge",
+      "total": 1910,
+      "counts": {
+        "tv": 283,
+        "movie": 66,
+        "speech": 135,
+        "book": 1426,
+        "all": 1910
+      },
+      "server_ms": 227.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "recreate",
+      "total": 1633,
+      "counts": {
+        "tv": 70,
+        "movie": 22,
+        "speech": 273,
+        "book": 1268,
+        "all": 1633
+      },
+      "server_ms": 9.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "bunk",
+      "total": 781,
+      "counts": {
+        "tv": 58,
+        "movie": 59,
+        "speech": 86,
+        "book": 578,
+        "all": 781
+      },
+      "server_ms": 40.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "electrical",
+      "total": 5705,
+      "counts": {
+        "tv": 337,
+        "movie": 141,
+        "speech": 2332,
+        "book": 2895,
+        "all": 5705
+      },
+      "server_ms": 10.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "birth",
+      "total": 12521,
+      "counts": {
+        "tv": 2159,
+        "movie": 779,
+        "speech": 1345,
+        "book": 8238,
+        "all": 12521
+      },
+      "server_ms": 15.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "weekend",
+      "total": 1699,
+      "counts": {
+        "tv": 1003,
+        "movie": 341,
+        "speech": 264,
+        "book": 91,
+        "all": 1699
+      },
+      "server_ms": 13.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "curative",
+      "total": 45,
+      "counts": {
+        "tv": 1,
+        "movie": 0,
+        "speech": 4,
+        "book": 40,
+        "all": 45
+      },
+      "server_ms": 159.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "garage",
+      "total": 1526,
+      "counts": {
+        "tv": 654,
+        "movie": 253,
+        "speech": 449,
+        "book": 170,
+        "all": 1526
+      },
+      "server_ms": 12.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "asymmetry",
+      "total": 597,
+      "counts": {
+        "tv": 70,
+        "movie": 1,
+        "speech": 318,
+        "book": 208,
+        "all": 597
+      },
+      "server_ms": 11.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "luggage",
+      "total": 633,
+      "counts": {
+        "tv": 66,
+        "movie": 42,
+        "speech": 20,
+        "book": 505,
+        "all": 633
+      },
+      "server_ms": 17.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "generative",
+      "total": 7326,
+      "counts": {
+        "tv": 275,
+        "movie": 153,
+        "speech": 3051,
+        "book": 3847,
+        "all": 7326
+      },
+      "server_ms": 12.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "ending",
+      "total": 8605,
+      "counts": {
+        "tv": 860,
+        "movie": 277,
+        "speech": 1487,
+        "book": 5981,
+        "all": 8605
+      },
+      "server_ms": 14.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "intermix",
+      "total": 1306,
+      "counts": {
+        "tv": 30,
+        "movie": 12,
+        "speech": 48,
+        "book": 1216,
+        "all": 1306
+      },
+      "server_ms": 14.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "depletion",
+      "total": 325,
+      "counts": {
+        "tv": 44,
+        "movie": 9,
+        "speech": 138,
+        "book": 134,
+        "all": 325
+      },
+      "server_ms": 12.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "plagiarise",
+      "total": 129,
+      "counts": {
+        "tv": 44,
+        "movie": 5,
+        "speech": 8,
+        "book": 72,
+        "all": 129
+      },
+      "server_ms": 18.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "alcohol",
+      "total": 1344,
+      "counts": {
+        "tv": 507,
+        "movie": 95,
+        "speech": 357,
+        "book": 385,
+        "all": 1344
+      },
+      "server_ms": 12.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "single",
+      "total": 17939,
+      "counts": {
+        "tv": 1358,
+        "movie": 662,
+        "speech": 3876,
+        "book": 12043,
+        "all": 17939
+      },
+      "server_ms": 12.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "IELTS-Only",
+      "word": "bicycle",
+      "total": 670,
+      "counts": {
+        "tv": 53,
+        "movie": 19,
+        "speech": 315,
+        "book": 283,
+        "all": 670
+      },
+      "server_ms": 11.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "inflow",
+      "total": 76,
+      "counts": {
+        "tv": 8,
+        "movie": 1,
+        "speech": 23,
+        "book": 44,
+        "all": 76
+      },
+      "server_ms": 18.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "surtax",
+      "total": 3,
+      "counts": {
+        "tv": 0,
+        "movie": 0,
+        "speech": 0,
+        "book": 3,
+        "all": 3
+      },
+      "server_ms": 12.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "commandment",
+      "total": 1694,
+      "counts": {
+        "tv": 20,
+        "movie": 7,
+        "speech": 89,
+        "book": 1578,
+        "all": 1694
+      },
+      "server_ms": 11.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "councilor",
+      "total": 5634,
+      "counts": {
+        "tv": 482,
+        "movie": 190,
+        "speech": 373,
+        "book": 4589,
+        "all": 5634
+      },
+      "server_ms": 12.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "occupancy",
+      "total": 764,
+      "counts": {
+        "tv": 26,
+        "movie": 3,
+        "speech": 23,
+        "book": 712,
+        "all": 764
+      },
+      "server_ms": 17.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "couture",
+      "total": 166,
+      "counts": {
+        "tv": 44,
+        "movie": 4,
+        "speech": 3,
+        "book": 115,
+        "all": 166
+      },
+      "server_ms": 11.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "favouritism",
+      "total": 327,
+      "counts": {
+        "tv": 12,
+        "movie": 7,
+        "speech": 18,
+        "book": 290,
+        "all": 327
+      },
+      "server_ms": 17.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "troubleshooter",
+      "total": 17,
+      "counts": {
+        "tv": 7,
+        "movie": 0,
+        "speech": 10,
+        "book": 0,
+        "all": 17
+      },
+      "server_ms": 6.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "markup",
+      "total": 158,
+      "counts": {
+        "tv": 19,
+        "movie": 10,
+        "speech": 54,
+        "book": 75,
+        "all": 158
+      },
+      "server_ms": 16.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "obligate",
+      "total": 2165,
+      "counts": {
+        "tv": 169,
+        "movie": 54,
+        "speech": 167,
+        "book": 1775,
+        "all": 2165
+      },
+      "server_ms": 12.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "triplicate",
+      "total": 20,
+      "counts": {
+        "tv": 2,
+        "movie": 0,
+        "speech": 5,
+        "book": 13,
+        "all": 20
+      },
+      "server_ms": 17.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "appalling",
+      "total": 2130,
+      "counts": {
+        "tv": 124,
+        "movie": 35,
+        "speech": 347,
+        "book": 1624,
+        "all": 2130
+      },
+      "server_ms": 12.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "inactive",
+      "total": 467,
+      "counts": {
+        "tv": 8,
+        "movie": 6,
+        "speech": 40,
+        "book": 413,
+        "all": 467
+      },
+      "server_ms": 11.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "stainless",
+      "total": 315,
+      "counts": {
+        "tv": 14,
+        "movie": 5,
+        "speech": 36,
+        "book": 260,
+        "all": 315
+      },
+      "server_ms": 11.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "diplomat",
+      "total": 2249,
+      "counts": {
+        "tv": 162,
+        "movie": 50,
+        "speech": 319,
+        "book": 1718,
+        "all": 2249
+      },
+      "server_ms": 13.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "brokerage",
+      "total": 64,
+      "counts": {
+        "tv": 6,
+        "movie": 6,
+        "speech": 1,
+        "book": 51,
+        "all": 64
+      },
+      "server_ms": 12.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "prorate",
+      "total": 63,
+      "counts": {
+        "tv": 25,
+        "movie": 5,
+        "speech": 1,
+        "book": 32,
+        "all": 63
+      },
+      "server_ms": 9.8,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "unacceptable",
+      "total": 259,
+      "counts": {
+        "tv": 74,
+        "movie": 33,
+        "speech": 96,
+        "book": 56,
+        "all": 259
+      },
+      "server_ms": 12.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "embarrassing",
+      "total": 2576,
+      "counts": {
+        "tv": 733,
+        "movie": 217,
+        "speech": 288,
+        "book": 1338,
+        "all": 2576
+      },
+      "server_ms": 16.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "pseudo",
+      "total": 399,
+      "counts": {
+        "tv": 36,
+        "movie": 9,
+        "speech": 60,
+        "book": 294,
+        "all": 399
+      },
+      "server_ms": 10.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "consignment",
+      "total": 51,
+      "counts": {
+        "tv": 5,
+        "movie": 1,
+        "speech": 3,
+        "book": 42,
+        "all": 51
+      },
+      "server_ms": 15.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "epitomise",
+      "total": 195,
+      "counts": {
+        "tv": 2,
+        "movie": 0,
+        "speech": 34,
+        "book": 159,
+        "all": 195
+      },
+      "server_ms": 12.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "downside",
+      "total": 175,
+      "counts": {
+        "tv": 67,
+        "movie": 15,
+        "speech": 76,
+        "book": 17,
+        "all": 175
+      },
+      "server_ms": 11.4,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "bribery",
+      "total": 259,
+      "counts": {
+        "tv": 69,
+        "movie": 2,
+        "speech": 32,
+        "book": 156,
+        "all": 259
+      },
+      "server_ms": 12.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "BEC-Only",
+      "word": "expectation",
+      "total": 3164,
+      "counts": {
+        "tv": 139,
+        "movie": 52,
+        "speech": 440,
+        "book": 2533,
+        "all": 3164
+      },
+      "server_ms": 11.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "ethnology",
+      "total": 203,
+      "counts": {
+        "tv": 5,
+        "movie": 2,
+        "speech": 14,
+        "book": 182,
+        "all": 203
+      },
+      "server_ms": 20.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "dissolute",
+      "total": 1743,
+      "counts": {
+        "tv": 56,
+        "movie": 19,
+        "speech": 143,
+        "book": 1525,
+        "all": 1743
+      },
+      "server_ms": 15.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "tendentious",
+      "total": 11,
+      "counts": {
+        "tv": 0,
+        "movie": 1,
+        "speech": 3,
+        "book": 7,
+        "all": 11
+      },
+      "server_ms": 16.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "animadvert",
+      "total": 59,
+      "counts": {
+        "tv": 0,
+        "movie": 0,
+        "speech": 0,
+        "book": 59,
+        "all": 59
+      },
+      "server_ms": 12.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "inchoate",
+      "total": 37,
+      "counts": {
+        "tv": 0,
+        "movie": 1,
+        "speech": 11,
+        "book": 25,
+        "all": 37
+      },
+      "server_ms": 8.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "amulet",
+      "total": 175,
+      "counts": {
+        "tv": 16,
+        "movie": 19,
+        "speech": 2,
+        "book": 138,
+        "all": 175
+      },
+      "server_ms": 4.5,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "conjoin",
+      "total": 230,
+      "counts": {
+        "tv": 11,
+        "movie": 2,
+        "speech": 9,
+        "book": 208,
+        "all": 230
+      },
+      "server_ms": 9.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "mortify",
+      "total": 1322,
+      "counts": {
+        "tv": 44,
+        "movie": 13,
+        "speech": 19,
+        "book": 1246,
+        "all": 1322
+      },
+      "server_ms": 8.2,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "canard",
+      "total": 3247,
+      "counts": {
+        "tv": 264,
+        "movie": 100,
+        "speech": 679,
+        "book": 2204,
+        "all": 3247
+      },
+      "server_ms": 6.9,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "ponderable",
+      "total": 14,
+      "counts": {
+        "tv": 0,
+        "movie": 0,
+        "speech": 0,
+        "book": 14,
+        "all": 14
+      },
+      "server_ms": 6.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "denouement",
+      "total": 101,
+      "counts": {
+        "tv": 3,
+        "movie": 0,
+        "speech": 2,
+        "book": 96,
+        "all": 101
+      },
+      "server_ms": 16.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "scad",
+      "total": 4,
+      "counts": {
+        "tv": 0,
+        "movie": 2,
+        "speech": 0,
+        "book": 2,
+        "all": 4
+      },
+      "server_ms": 9.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "unidimensional",
+      "total": 4,
+      "counts": {
+        "tv": 0,
+        "movie": 0,
+        "speech": 4,
+        "book": 0,
+        "all": 4
+      },
+      "server_ms": 2.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "ornithologist",
+      "total": 81,
+      "counts": {
+        "tv": 7,
+        "movie": 0,
+        "speech": 12,
+        "book": 62,
+        "all": 81
+      },
+      "server_ms": 19.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "gnome",
+      "total": 1904,
+      "counts": {
+        "tv": 109,
+        "movie": 30,
+        "speech": 1049,
+        "book": 716,
+        "all": 1904
+      },
+      "server_ms": 11.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "chipmunk",
+      "total": 188,
+      "counts": {
+        "tv": 34,
+        "movie": 83,
+        "speech": 4,
+        "book": 67,
+        "all": 188
+      },
+      "server_ms": 12.7,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "tyranny",
+      "total": 1693,
+      "counts": {
+        "tv": 35,
+        "movie": 18,
+        "speech": 90,
+        "book": 1550,
+        "all": 1693
+      },
+      "server_ms": 12.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "gratification",
+      "total": 909,
+      "counts": {
+        "tv": 17,
+        "movie": 3,
+        "speech": 92,
+        "book": 797,
+        "all": 909
+      },
+      "server_ms": 11.6,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "marshal",
+      "total": 2742,
+      "counts": {
+        "tv": 243,
+        "movie": 195,
+        "speech": 171,
+        "book": 2133,
+        "all": 2742
+      },
+      "server_ms": 12.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "unspotted",
+      "total": 128,
+      "counts": {
+        "tv": 2,
+        "movie": 4,
+        "speech": 2,
+        "book": 120,
+        "all": 128
+      },
+      "server_ms": 17.3,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "equable",
+      "total": 459,
+      "counts": {
+        "tv": 1,
+        "movie": 2,
+        "speech": 10,
+        "book": 446,
+        "all": 459
+      },
+      "server_ms": 13.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "freckle",
+      "total": 297,
+      "counts": {
+        "tv": 28,
+        "movie": 11,
+        "speech": 20,
+        "book": 238,
+        "all": 297
+      },
+      "server_ms": 17.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "garble",
+      "total": 1494,
+      "counts": {
+        "tv": 183,
+        "movie": 68,
+        "speech": 69,
+        "book": 1174,
+        "all": 1494
+      },
+      "server_ms": 13.1,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "staunch",
+      "total": 481,
+      "counts": {
+        "tv": 4,
+        "movie": 5,
+        "speech": 12,
+        "book": 460,
+        "all": 481
+      },
+      "server_ms": 18.0,
+      "attempts": 2,
+      "stable": true
+    },
+    {
+      "stratum": "GRE-Only",
+      "word": "multiplicity",
+      "total": 561,
+      "counts": {
+        "tv": 7,
+        "movie": 2,
+        "speech": 80,
+        "book": 472,
+        "all": 561
+      },
+      "server_ms": 10.6,
+      "attempts": 2,
+      "stable": true
+    }
+  ],
+  "idiom_pool_size": 584,
+  "idiom_records": [
+    {
+      "url": "https://www.xoenglish.com/phrase/sing-one-s-praise/",
+      "headword": "Sing one's praise",
+      "query": "sing one's praise",
+      "slot_type": "one's",
+      "smart": {
+        "total": 113,
+        "counts": {
+          "tv": 9,
+          "movie": 5,
+          "speech": 1,
+          "book": 98,
+          "all": 113
+        },
+        "server_ms": 12.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/worth-one-s-while/",
+      "headword": "Worth one's while",
+      "query": "worth one's while",
+      "slot_type": "one's",
+      "smart": {
+        "total": 240,
+        "counts": {
+          "tv": 23,
+          "movie": 10,
+          "speech": 4,
+          "book": 203,
+          "all": 240
+        },
+        "server_ms": 11.0,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 6,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 6,
+          "all": 6
+        },
+        "server_ms": 11.2,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/blow-something-on-someone/",
+      "headword": "Blow sth on someone",
+      "query": "blow something on someone",
+      "slot_type": "someone",
+      "smart": {
+        "total": 128,
+        "counts": {
+          "tv": 24,
+          "movie": 10,
+          "speech": 4,
+          "book": 90,
+          "all": 128
+        },
+        "server_ms": 14.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/up-to-one-s-neck-in-something/",
+      "headword": "Up to one's neck in something",
+      "query": "up to one's neck in something",
+      "slot_type": "one's",
+      "smart": {
+        "total": 28,
+        "counts": {
+          "tv": 6,
+          "movie": 0,
+          "speech": 1,
+          "book": 21,
+          "all": 28
+        },
+        "server_ms": 12.6,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.2,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/slip-one-s-mind/",
+      "headword": "Slip one’s mind",
+      "query": "slip one's mind",
+      "slot_type": "something",
+      "smart": {
+        "total": 29,
+        "counts": {
+          "tv": 17,
+          "movie": 6,
+          "speech": 0,
+          "book": 6,
+          "all": 29
+        },
+        "server_ms": 12.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/put-one-s-cards-on-the-table/",
+      "headword": "Put one's cards on the table",
+      "query": "put one's cards on the table",
+      "slot_type": "one's",
+      "smart": {
+        "total": 4,
+        "counts": {
+          "tv": 1,
+          "movie": 1,
+          "speech": 0,
+          "book": 2,
+          "all": 4
+        },
+        "server_ms": 15.5,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.2,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/bum-someone-out/",
+      "headword": "Bum someone out",
+      "query": "bum someone out",
+      "slot_type": "someone",
+      "smart": {
+        "total": 25,
+        "counts": {
+          "tv": 19,
+          "movie": 5,
+          "speech": 1,
+          "book": 0,
+          "all": 25
+        },
+        "server_ms": 0.3,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/make-something-come-alive/",
+      "headword": "Make sth come alive",
+      "query": "make something come alive",
+      "slot_type": "something",
+      "smart": {
+        "total": 16,
+        "counts": {
+          "tv": 2,
+          "movie": 1,
+          "speech": 9,
+          "book": 4,
+          "all": 16
+        },
+        "server_ms": 6.0,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/take-matters-into-one-s-own-hand/",
+      "headword": "Take matters into one's own hand",
+      "query": "take matters into one's own hand",
+      "slot_type": "one's",
+      "smart": {
+        "total": 32,
+        "counts": {
+          "tv": 12,
+          "movie": 5,
+          "speech": 7,
+          "book": 8,
+          "all": 32
+        },
+        "server_ms": 14.8,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/voice-one-s-opinion/",
+      "headword": "Voice one's opinion",
+      "query": "voice one's opinion",
+      "slot_type": "one's",
+      "smart": {
+        "total": 6,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 2,
+          "book": 4,
+          "all": 6
+        },
+        "server_ms": 11.2,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/spare-somebody-something/",
+      "headword": "Spare somebody something",
+      "query": "spare somebody something",
+      "slot_type": "somebody",
+      "smart": {
+        "total": 3591,
+        "counts": {
+          "tv": 219,
+          "movie": 80,
+          "speech": 66,
+          "book": 3226,
+          "all": 3591
+        },
+        "server_ms": 0.3,
+        "attempts": 3,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/cut-somebody-some-slack/",
+      "headword": "Cut sb some slack",
+      "query": "cut somebody some slack",
+      "slot_type": "something",
+      "smart": {
+        "total": 25,
+        "counts": {
+          "tv": 22,
+          "movie": 3,
+          "speech": 0,
+          "book": 0,
+          "all": 25
+        },
+        "server_ms": 0.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/cost-somebody-an-arm-and-a-leg/",
+      "headword": "Cost sb an arm and a leg",
+      "query": "cost somebody an arm and a leg",
+      "slot_type": "something",
+      "smart": {
+        "total": 5,
+        "counts": {
+          "tv": 4,
+          "movie": 1,
+          "speech": 0,
+          "book": 0,
+          "all": 5
+        },
+        "server_ms": 0.2,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/take-one-s-breath-away/",
+      "headword": "Take one's breath away",
+      "query": "take one's breath away",
+      "slot_type": "one's",
+      "smart": {
+        "total": 109,
+        "counts": {
+          "tv": 13,
+          "movie": 9,
+          "speech": 10,
+          "book": 77,
+          "all": 109
+        },
+        "server_ms": 7.3,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 1,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 1,
+          "all": 1
+        },
+        "server_ms": 6.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/give-someone-the-creeps/",
+      "headword": "Give someone the creeps",
+      "query": "give someone the creeps",
+      "slot_type": "someone",
+      "smart": {
+        "total": 31,
+        "counts": {
+          "tv": 5,
+          "movie": 7,
+          "speech": 0,
+          "book": 19,
+          "all": 31
+        },
+        "server_ms": 5.0,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/fall-flat-on-one-s-face/",
+      "headword": "Fall flat on one's face",
+      "query": "fall flat on one's face",
+      "slot_type": "one's",
+      "smart": {
+        "total": 7,
+        "counts": {
+          "tv": 2,
+          "movie": 0,
+          "speech": 1,
+          "book": 4,
+          "all": 7
+        },
+        "server_ms": 4.6,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/steal-one-s-thunder/",
+      "headword": "Steal one's thunder",
+      "query": "steal one's thunder",
+      "slot_type": "one's",
+      "smart": {
+        "total": 32,
+        "counts": {
+          "tv": 23,
+          "movie": 4,
+          "speech": 2,
+          "book": 3,
+          "all": 32
+        },
+        "server_ms": 10.9,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/command-one-s-attention/",
+      "headword": "Command one's attention",
+      "query": "command one's attention",
+      "slot_type": "one's",
+      "smart": {
+        "total": 23,
+        "counts": {
+          "tv": 1,
+          "movie": 1,
+          "speech": 2,
+          "book": 19,
+          "all": 23
+        },
+        "server_ms": 12.8,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.0,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/in-the-palm-of-one-s-hand/",
+      "headword": "In the palm of one's hand",
+      "query": "in the palm of one's hand",
+      "slot_type": "one's",
+      "smart": {
+        "total": 59,
+        "counts": {
+          "tv": 1,
+          "movie": 6,
+          "speech": 17,
+          "book": 35,
+          "all": 59
+        },
+        "server_ms": 12.5,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 1,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 1,
+          "all": 1
+        },
+        "server_ms": 11.7,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/pull-one-s-weight/",
+      "headword": "Pull one's weight",
+      "query": "pull one's weight",
+      "slot_type": "one's",
+      "smart": {
+        "total": 23,
+        "counts": {
+          "tv": 13,
+          "movie": 6,
+          "speech": 2,
+          "book": 2,
+          "all": 23
+        },
+        "server_ms": 10.3,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/eating-out-of-one-s-hand/",
+      "headword": "Eating out of one's hand",
+      "query": "eating out of one's hand",
+      "slot_type": "one's",
+      "smart": {
+        "total": 18,
+        "counts": {
+          "tv": 6,
+          "movie": 2,
+          "speech": 0,
+          "book": 10,
+          "all": 18
+        },
+        "server_ms": 12.1,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.2,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/get-on-one-s-nerves/",
+      "headword": "Get on one's nerves",
+      "query": "get on one's nerves",
+      "slot_type": "one's",
+      "smart": {
+        "total": 76,
+        "counts": {
+          "tv": 17,
+          "movie": 8,
+          "speech": 2,
+          "book": 49,
+          "all": 76
+        },
+        "server_ms": 13.5,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/head-somebody-off-at-the-pass/",
+      "headword": "Head somebody off at the pass",
+      "query": "head somebody off at the pass",
+      "slot_type": "somebody",
+      "smart": {
+        "total": 4,
+        "counts": {
+          "tv": 4,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 4
+        },
+        "server_ms": 0.2,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/put-one-s-eggs-in-one-basket/",
+      "headword": "Put one's eggs in one basket",
+      "query": "put one's eggs in one basket",
+      "slot_type": "one's",
+      "smart": {
+        "total": 17,
+        "counts": {
+          "tv": 3,
+          "movie": 0,
+          "speech": 3,
+          "book": 11,
+          "all": 17
+        },
+        "server_ms": 19.1,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/breath-down-one-s-neck/",
+      "headword": "Breath down one's neck",
+      "query": "breath down one's neck",
+      "slot_type": "one's",
+      "smart": {
+        "total": 18,
+        "counts": {
+          "tv": 10,
+          "movie": 5,
+          "speech": 3,
+          "book": 0,
+          "all": 18
+        },
+        "server_ms": 0.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/class-someone-up/",
+      "headword": "Class someone up",
+      "query": "class someone up",
+      "slot_type": "someone",
+      "smart": {
+        "total": 17,
+        "counts": {
+          "tv": 8,
+          "movie": 0,
+          "speech": 0,
+          "book": 9,
+          "all": 17
+        },
+        "server_ms": 12.0,
+        "attempts": 3,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/in-one-s-defense/",
+      "headword": "In one's defense",
+      "query": "in one's defense",
+      "slot_type": "one's",
+      "smart": {
+        "total": 509,
+        "counts": {
+          "tv": 86,
+          "movie": 15,
+          "speech": 9,
+          "book": 399,
+          "all": 509
+        },
+        "server_ms": 12.1,
+        "attempts": 3,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/shoot-someone-down/",
+      "headword": "Shoot someone down",
+      "query": "shoot someone down",
+      "slot_type": "someone",
+      "smart": {
+        "total": 117,
+        "counts": {
+          "tv": 22,
+          "movie": 14,
+          "speech": 6,
+          "book": 75,
+          "all": 117
+        },
+        "server_ms": 12.8,
+        "attempts": 3,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/keep-someone-something-afloat/",
+      "headword": "Keep someone /something afloat",
+      "query": "keep someone afloat",
+      "slot_type": "someone",
+      "smart": {
+        "total": 53,
+        "counts": {
+          "tv": 15,
+          "movie": 4,
+          "speech": 5,
+          "book": 29,
+          "all": 53
+        },
+        "server_ms": 13.3,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    },
+    {
+      "url": "https://www.xoenglish.com/phrase/peel-something-back/",
+      "headword": "Peel something back",
+      "query": "peel something back",
+      "slot_type": "something",
+      "smart": {
+        "total": 57,
+        "counts": {
+          "tv": 5,
+          "movie": 1,
+          "speech": 6,
+          "book": 45,
+          "all": 57
+        },
+        "server_ms": 17.4,
+        "attempts": 2,
+        "stable": true
+      },
+      "exact_quoted": {
+        "total": 0,
+        "counts": {
+          "tv": 0,
+          "movie": 0,
+          "speech": 0,
+          "book": 0,
+          "all": 0
+        },
+        "server_ms": 0.1,
+        "attempts": 2,
+        "stable": true
+      }
+    }
+  ],
+  "filter_note": "Single-word strata filtered a priori to alphabetic tokens >= 4 chars (^[a-z]{4,}$) to exclude 2-3 char abbreviations/OCR artifacts.",
+  "strata_pool_sizes_ge4": {
+    "Core-4": 578,
+    "IELTS-Only": 1342,
+    "BEC-Only": 536,
+    "GRE-Only": 3295
+  }
+}
