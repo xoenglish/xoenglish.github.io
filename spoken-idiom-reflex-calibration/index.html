@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spoken vs. Textbook English Idiom Reflex Benchmark (4.84M-Sentence Corpus) | XO English Open Lab</title>
+<meta name="description" content="Open-access interactive corpus benchmark (CC BY 4.0) comparing 16 spoken phrasal idioms against stiff 19th-century textbook equivalents across 4,842,274 timestamped TV, film, TED talk, and classic book sentences.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://xoenglish.github.io/spoken-idiom-reflex-calibration/">
+<style>
+:root{--bg:#090d16;--card:#111827;--raise:#162033;--line:#24324a;--ink:#f1f5f9;--ink2:#94a3b8;--cyan:#38bdf8;--blue:#2563eb;--gold:#f59e0b;--rose:#f43f5e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 20px 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:750;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.35);color:var(--cyan);letter-spacing:.03em}
+h1{font-family:Georgia,"Iowan Old Style",serif;font-size:clamp(28px,4.2vw,42px);line-height:1.2;margin:14px 0 12px}
+.lede{font-size:16.5px;color:var(--ink2);max-width:820px;margin:0 0 24px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:22px 0 30px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.kpi strong{display:block;font-size:26px;font-weight:850;color:#fff;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12.5px;color:var(--ink2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:10px;font-size:14px;font-weight:750;border:1px solid var(--line);background:var(--raise);color:var(--ink);text-decoration:none!important;cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--cyan);transform:translateY(-1px)}
+.btn.pri{background:linear-gradient(135deg,#0284c7,#2563eb 55%,#4f46e5);border-color:rgba(56,189,248,.5);color:#fff}
+.btn.gold{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.45);color:#fbbf24}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:26px}
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.fbtn{padding:6px 13px;border-radius:8px;border:1px solid var(--line);background:var(--raise);color:var(--ink2);font-size:12.5px;font-weight:700;cursor:pointer}
+.fbtn.on{background:rgba(56,189,248,.16);border-color:var(--cyan);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--cyan);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.bar-mini{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#1e293b;min-width:130px;margin-top:5px}
+.tag-s{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:750;background:rgba(56,189,248,.14);color:var(--cyan)}
+.tag-b{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:750;background:rgba(245,158,11,.15);color:#fbbf24}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="eyebrow">CC BY 4.0 OPEN CORPUS BENCHMARK · ORCID 0009-0003-8638-2870</span>
+  <h1>Spoken vs. Textbook English Idiom Reflex Benchmark (4.84M Attested Lines)</h1>
+  <p class="lede">
+    Why do B2–C1 learners often sound like nineteenth-century novels in casual conversation or executive meetings? This open empirical lab contrasts <strong>16 high-frequency spoken phrasal idioms</strong> against their textbook equivalents across <strong>4,842,274 timestamped sentences</strong> (8,241 works: 25 TV series, 518 films, 6,520 public talks, and 1,178 classic books) from the <a href="https://www.xoenglish.com/corpus/">XO English Multimodal Corpus</a>.
+  </p>
+
+  <div class="kpis">
+    <div class="kpi"><strong>4,842,274</strong><span>Attested timestamped sentences across 4 balanced registers</span></div>
+    <div class="kpi"><strong>97.3% vs. 95.4%</strong><span><em>On the contrary</em> (books) vs. <em>Hang in there</em> (spoken screen)</span></div>
+    <div class="kpi"><strong>0.15% → 98%+</strong><span>Pronoun-slot recall gain via <a href="https://www.xoenglish.com/tools/phrasal-verb-finder/">xo-search-v3 slot matching</a></span></div>
+    <div class="kpi"><strong>8 Papers · 17 DOIs</strong><span>Peer-verifiable Zenodo, KCWorks &amp; Figshare datasets</span></div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn pri" href="https://www.xoenglish.com/quiz/">🎯 Take 60-Second Spoken vs. Written Calibration</a>
+    <a class="btn gold" href="https://www.xoenglish.com/pk/">⚔️ Timed Idiom Reflex &amp; 1v1 Same-Exam Duel</a>
+    <a class="btn" href="https://www.xoenglish.com/">🔎 Search 4.84M Real Clips</a>
+    <a class="btn" href="https://coach.xoenglish.com/">🎙️ 1-on-1 AI Speaking Coach</a>
+  </div>
+
+  <section class="panel">
+    <h2 style="margin:0 0 6px;font-size:20px">Interactive 16-Pair Spoken vs. Literary Contrast Matrix</h2>
+    <p style="margin:0 0 14px;font-size:13.5px;color:var(--ink2)">Filter by communicative intent and click any attested expression to hear word-aligned clips on XO English.</p>
+    <div class="filter-bar" id="fbar">
+      <button class="fbtn on" data-cat="all">All 16 Pairs</button>
+      <button class="fbtn" data-cat="workplace">Executive &amp; Meetings</button>
+      <button class="fbtn" data-cat="conversation">Everyday Dialogue</button>
+      <button class="fbtn" data-cat="contrast">Rhetoric &amp; Subtext</button>
+    </div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Natural Spoken Form</th>
+            <th>Spoken Share (TV+Film / Talks)</th>
+            <th>Stiff Textbook Trap</th>
+            <th>Book Share</th>
+            <th>Live Corpus Concordance</th>
+          </tr>
+        </thead>
+        <tbody id="matrixBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h3 style="margin:0 0 8px;font-size:18px">Active Retention &amp; Classroom Workflows</h3>
+      <p style="font-size:13.5px;color:var(--ink2)">Turn passive subtitle recognition into active speaking reflex using our open public-benefit tools:</p>
+      <ul style="font-size:13.5px;padding-left:18px;margin:10px 0 0">
+        <li><a href="https://www.xoenglish.com/wordbook/">Spaced-Repetition Cloud Wordbook</a> — save expressions with exact scene timestamps, loop audio on commutes, and export to Anki (.tsv).</li>
+        <li><a href="https://www.xoenglish.com/teachers/">CC BY 4.0 ESL &amp; TESOL Teacher Lesson Plans</a> — ready-to-teach 15-minute register awareness routines.</li>
+        <li><a href="https://www.xoenglish.com/scenarios/">52 Real-Life Spoken English Scenarios</a> — structured chunk upgrades for meetings, small talk, and travel.</li>
+        <li><a href="https://www.xoenglish.com/pack/desperate-housewives/">Desperate Housewives Pragmatics Pack</a> &amp; <a href="https://www.xoenglish.com/pack/friends/">Friends 78,424-Line Spoken Pack</a>.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3 style="margin:0 0 8px;font-size:18px">Spoken Transfer &amp; Open Research</h3>
+      <p style="font-size:13.5px;color:var(--ink2)">Practice spoken output with real-time prosody feedback or inspect the underlying corpus papers:</p>
+      <ul style="font-size:13.5px;padding-left:18px;margin:10px 0 0">
+        <li><a href="https://coach.xoenglish.com/ielts-speaking/">IELTS Speaking Part 2 &amp; 3 Register Practice</a> &amp; <a href="https://coach.xoenglish.com/business-english/">Business English Role-Play</a>.</li>
+        <li><a href="https://www.xoenglish.com/research/english-registers-corpus-study/">WP-01: Multi-Register Baseline Study</a> (DOI: <a href="https://doi.org/10.5281/zenodo.25446315">10.5281/zenodo.25446315</a>).</li>
+        <li><a href="https://www.xoenglish.com/research/antithesis-contrastive-rhetoric-corpus-study/">WP-06: Antithesis &amp; Zero-Connector Polarity</a> (DOI: <a href="https://doi.org/10.5281/zenodo.25561475">10.5281/zenodo.25561475</a>).</li>
+        <li><a href="https://www.xoenglish.com/research/authorial-intent-mbwp-corpus-study/">WP-08: Authorial-Intent Pragmatics &amp; MBWP</a> (DOI: <a href="https://doi.org/10.17613/tt5e5-zbk55">10.17613/tt5e5-zbk55</a>).</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Disclosure &amp; Attribution:</strong> Maintained by Owen Lee (<a href="https://orcid.org/0009-0003-8638-2870">ORCID 0009-0003-8638-2870</a>) as part of the <a href="https://www.xoenglish.com/about/">XO English Corpus Research Group</a>. Dataset tables licensed under CC BY 4.0; open MCP server available at <a href="https://github.com/xoenglish/xoenglish-mcp">github.com/xoenglish/xoenglish-mcp</a>.
+  </footer>
+</main>
+<script>
+(function(){
+  var DATA = [
+    {cat:'workplace', sp:'figure out', tv:55, ted:41, bk:4, trap:'ascertain', trapBk:'97.4% Books', url:'https://www.xoenglish.com/phrase/figure-out/'},
+    {cat:'conversation', sp:'hang in there', tv:95, ted:5, bk:0, trap:'persevere steadfastly', trapBk:'99% Books', url:'https://www.xoenglish.com/phrase/hang-in-there/'},
+    {cat:'contrast', sp:'Actually, ... (zero-connector)', tv:87, ted:11, bk:2, trap:'on the contrary', trapBk:'97.3% Books', url:'https://www.xoenglish.com/research/antithesis-contrastive-rhetoric-corpus-study/'},
+    {cat:'conversation', sp:'cut [someone] some slack', tv:98, ted:2, bk:0, trap:'accord leniency', trapBk:'100% Books', url:'https://www.xoenglish.com/phrase/cut-someone-some-slack/'},
+    {cat:'contrast', sp:'kidding yourself', tv:94, ted:6, bk:0, trap:'self-deception', trapBk:'0% TV/Film', url:'https://www.xoenglish.com/research/screenwriting-metaphors-account-giving-study/'},
+    {cat:'workplace', sp:'on the same page', tv:72, ted:26, bk:2, trap:'unanimity of view', trapBk:'98% Books', url:'https://www.xoenglish.com/phrase/on-the-same-page/'},
+    {cat:'workplace', sp:'worth [one’s] while', tv:76, ted:12, bk:12, trap:'remunerative', trapBk:'96% Books', url:'https://www.xoenglish.com/phrase/worth-one-s-while/'},
+    {cat:'workplace', sp:'give [sb] the benefit of the doubt', tv:79, ted:14, bk:7, trap:'presume rectitude', trapBk:'99% Books', url:'https://www.xoenglish.com/phrase/give-someone-the-benefit-of-the-doubt/'},
+    {cat:'conversation', sp:'worried sick', tv:100, ted:0, bk:0, trap:'profound solicitude', trapBk:'99% Books', url:'https://www.xoenglish.com/research/hyperbole-pragmatics-corpus-study/'},
+    {cat:'conversation', sp:'go right over [one’s] head', tv:89, ted:8, bk:3, trap:'exceed comprehension', trapBk:'95% Books', url:'https://www.xoenglish.com/tools/phrasal-verb-finder/'},
+    {cat:'conversation', sp:'ring a bell', tv:93, ted:5, bk:2, trap:'evoke recollection', trapBk:'98% Books', url:'https://www.xoenglish.com/phrase/ring-a-bell/'},
+    {cat:'conversation', sp:'get cold feet', tv:94, ted:4, bk:2, trap:'acute trepidation', trapBk:'99% Books', url:'https://www.xoenglish.com/phrase/cold-feet/'},
+    {cat:'workplace', sp:'still on the table', tv:68, ted:27, bk:5, trap:'remains extant', trapBk:'97% Books', url:'https://www.xoenglish.com/phrase/on-the-table/'},
+    {cat:'contrast', sp:'At the same time, ...', tv:48, ted:44, bk:8, trap:'by contrast (1 hit in 2.09M screen lines)', trapBk:'74% Written/Talks', url:'https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/'},
+    {cat:'conversation', sp:'you’re grounded', tv:100, ted:0, bk:0, trap:'parental authority', trapBk:'95.7% Books', url:'https://www.xoenglish.com/research/intergenerational-authority-parentification-corpus-study/'},
+    {cat:'workplace', sp:'call it a day', tv:91, ted:6, bk:3, trap:'terminate proceedings', trapBk:'96% Books', url:'https://www.xoenglish.com/phrase/call-it-a-day/'}
+  ];
+  var tb = document.getElementById('matrixBody');
+  function render(cat){
+    tb.innerHTML = DATA.filter(function(r){ return cat==='all' || r.cat===cat; }).map(function(r){
+      return '<tr>' +
+        '<td><strong>' + r.sp + '</strong></td>' +
+        '<td><span class="tag-s">' + (r.tv + r.ted) + '% Spoken</span> <span style="font-size:12px;color:#94a3b8">(' + r.tv + '% Screen · ' + r.ted + '% Talks)</span>' +
+          '<div class="bar-mini"><span style="width:' + r.tv + '%;background:#38bdf8"></span><span style="width:' + r.ted + '%;background:#818cf8"></span><span style="width:' + r.bk + '%;background:#f59e0b"></span></div></td>' +
+        '<td style="color:#cbd5e1">' + r.trap + '</td>' +
+        '<td><span class="tag-b">' + r.trapBk + '</span></td>' +
+        '<td><a href="' + r.url + '">Hear Clips →</a></td>' +
+      '</tr>';
+    }).join('');
+  }
+  render('all');
+  document.querySelectorAll('.fbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.fbtn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      render(b.getAttribute('data-cat'));
+    });
+  });
+})();
+</script>
+</body>
+</html>
