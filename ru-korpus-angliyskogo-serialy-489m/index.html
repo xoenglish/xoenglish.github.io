@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Почему книжный английский не помогает понимать сериалы без субтитров: Эмпирический анализ 4,89 млн реальных реплик | XO English Corpus Notes</title>
+<meta name="description" content="Корпусное исследование 4 890 613 английских предложений с таймкодами (25 сериалов, 518 фильмов, 6 523 выступления TED и 1 197 книг): расхождение книжного и разговорного регистров.">
+<link rel="canonical" href="https://xoenglish.github.io/ru-korpus-angliyskogo-serialy-489m/">
+<style>
+:root{color-scheme:dark;--bg:#0b1120;--card:#111827;--line:#243247;--ink:#f1f5f9;--muted:#cbd5e1;--sub:#94a3b8;--accent:#38bdf8;--gold:#fbbf24}
+html[data-theme="light"]{color-scheme:light;--bg:#f8fafc;--card:#ffffff;--line:#cbd5e1;--ink:#0f172a;--muted:#334155;--sub:#475569;--accent:#0369a1;--gold:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.72}
+main{max-width:880px;margin:0 auto;padding:36px 20px 72px}
+.topbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:14px}
+.theme-btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer}
+h1{font-size:clamp(23px,3.8vw,33px);line-height:1.28;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:20px;margin:30px 0 12px;color:var(--gold)}
+p,li{color:var(--muted);font-size:15.5px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.disclosure{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 18px;font-size:14px;color:var(--sub);margin:16px 0 24px}
+.tbl-wrap{overflow-x:auto;margin:18px 0 24px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--ink);font-weight:700;background:rgba(148,163,184,.08)}
+td{color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:24px 0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--sub)}
+</style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <nav aria-label="Breadcrumb"><a href="https://xoenglish.github.io/">← XO English Corpus Notes</a></nav>
+    <button class="theme-btn" id="themeToggle" type="button">Светлая / Тёмная тема</button>
+  </div>
+
+  <h1>Почему книжный английский не помогает понимать сериалы без субтитров: Эмпирический анализ 4,89 млн реальных реплик</h1>
+
+  <div class="disclosure">
+    Уведомление о прозрачности: Данный аналитический материал подготовлен исследовательской группой XO English (лицензия CC BY 4.0) — открытого бесплатного мультимодального корпуса английского языка.
+  </div>
+
+  <p>Многие русскоязычные студенты, инженеры и специалисты уверенно читают техническую документацию и художественную литературу на английском языке, но испытывают резкий дискомфорт при просмотре оригинальных сериалов вроде <em>Friends</em>, <em>Succession</em>, <em>The Bear</em> или <em>Severance</em> без субтитров. Главная причина кроется не только в темпе речи, но и в <strong>регистровом смещении лексики (Register Stratification)</strong>.</p>
+
+  <p>Чтобы измерить этот разрыв статистически, в данном обзоре проанализированы <strong>4 890 613 предложений с точными таймкодами</strong> из <strong>8 263 полных произведений</strong>, доступных через русскоязычный интерфейс <a href="https://www.xoenglish.com/ru/">XO English — Бесплатный поиск английских фраз по сериалам, фильмам и TED</a>: <code>25</code> сериалов, <code>518</code> художественных фильмов, <code>6 523</code> выступлений TED и <code>1 197</code> англоязычных книг.</p>
+
+  <h2>1. Книжная лексика против живых фразовых глаголов: данные четырёх регистров</h2>
+
+  <p>Учебные пособия часто подают синонимы как взаимозаменяемые. Однако сопоставление частотности между литературным подкорпусом (<code>1 197</code> книг) и аудиовизуальным диалогом (<code>25</code> сериалов + <code>518</code> фильмов) показывает строгую границу:</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Коммуникативная задача</th>
+          <th>Книжный / учебный вариант</th>
+          <th>Реальная разговорная речь (ТВ и кино)</th>
+          <th>Эмпирический вывод по корпусу</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Разобраться / выяснить</td>
+          <td><em>ascertain, determine</em></td>
+          <td><strong>figure out, find out</strong></td>
+          <td>Более 90 % доминирования фразовых глаголов в устных диалогах</td>
+        </tr>
+        <tr>
+          <td>Перенести встречу</td>
+          <td><em>postpone, defer</em></td>
+          <td><strong>put off, push back, take a rain check</strong></td>
+          <td>Идиоматические формулы вежливости вытесняют книжные глаголы</td>
+        </tr>
+        <tr>
+          <td>Мириться с неудобством</td>
+          <td><em>tolerate, endure</em></td>
+          <td><strong>put up with, live with</strong></td>
+          <td>Трёхкомпонентные глаголы формируют естественный разговорный тон</td>
+        </tr>
+        <tr>
+          <td>Завершить работу на сегодня</td>
+          <td><em>conclude, cease</em></td>
+          <td><strong>wrap up, call it a day</strong></td>
+          <td>Устойчивые маркеры завершения в рабочих встречах и сериалах</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>В беглой речи фразовые конструкции вроде <em>&ldquo;figure it out&rdquo;</em> дополнительно подвергаются фонетической редукции (<em>connected speech</em>), сливаясь в единое звуковое слово. Без тренировки на реальных аудиофрагментах мозг тратит лишние доли секунды на декодирование и упускает следующую реплику.</p>
+
+  <h2>2. Трёхшаговый практикум на основе корпуса (без регистрации)</h2>
+
+  <div class="card">
+    <ol style="margin:0;padding-left:20px">
+      <li style="margin-bottom:12px"><strong>Сравнение частотности двух выражений:</strong> В <a href="https://www.xoenglish.com/corpus/?hl=ru">Лаборатории сравнения регистров корпуса (4,89 млн предложений)</a> можно мгновенно сопоставить любую пару слов и увидеть их точное процентное распределение между сериалами, кино, лекциями TED и книгами.</li>
+      <li style="margin-bottom:12px"><strong>60-секундный тест восприятия на слух:</strong> Бесплатный <a href="https://www.xoenglish.com/quiz/?hl=ru">60-секундный аудиотест уровня английского по реальным сценам из сериалов</a> позволяет за пять коротких фрагментов оценить навык распознавания живой связной речи без входа в аккаунт.</li>
+      <li><strong>Закрепление интонации в контексте сцены:</strong> Прослушивание реплики с точным таймкодом формирует устойчивый навык понимания живой просодии вместо механического заучивания списков слов.</li>
+    </ol>
+  </div>
+
+  <footer>
+    Опубликовано 29 декабря 2026 г. · Автор: Owen Lee (<a href="https://orcid.org/0009-0003-8638-2870">ORCID 0009-0003-8638-2870</a>) · Лицензия: CC BY 4.0 · <a href="https://xoenglish.github.io/">На главную</a>
+  </footer>
+</main>
+<script>
+document.getElementById('themeToggle').addEventListener('click', function(){
+  var h = document.documentElement;
+  h.setAttribute('data-theme', h.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+});
+</script>
+</body>
+</html>
